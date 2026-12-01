@@ -1,0 +1,2 @@
+# Radar BR Premium 3.0 Native (alpha)
+Android Java + MapLibre Native; no WebView. Online map, search, routes; local SQLite history. Public test build only. Data coverage and device behavior not validated. Mobile camera reports, offline regional map packs and live signal timing are not implemented. No credentials included. Radar database: Pardal, ODbL, https://github.com/murkiriel/pardal. Map data © OpenStreetMap contributors. Map delivery by OpenFreeMap. Search via Photon and Android Geocoder; routing via OSRM public service, prototype use.
