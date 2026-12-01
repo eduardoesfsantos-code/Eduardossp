@@ -2,7 +2,7 @@ plugins { id 'com.android.application' }
 android {
  namespace 'br.radarbr.nativeapp'
  compileSdk 35
- defaultConfig { applicationId 'br.radarbr.nativeapp'; minSdk 26; targetSdk 35; versionCode 310; versionName '3.1-alpha' }
+ defaultConfig { applicationId 'br.radarbr.nativeapp'; minSdk 26; targetSdk 35; versionCode 320; versionName '3.2-alpha' }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
 dependencies { implementation 'org.maplibre.gl:android-sdk:11.8.0' }
