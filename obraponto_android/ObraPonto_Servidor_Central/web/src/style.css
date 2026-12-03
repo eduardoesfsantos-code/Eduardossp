@@ -48,3 +48,6 @@
 .notification-text small{font-size:11px;color:#53667e}
 .notification-item>svg{flex-shrink:0;align-self:center}
 @media(max-width:540px){.worker-top{gap:8px}.worker-top-right{gap:6px}.worker-top-right .connection-mini{display:none}.notification-center{padding:12px}.notification-bell{margin-right:3px}}
+
+/* Identidade visual: ícone oficial específico do app, sem alterar logotipo cadastrado pela empresa. */
+.logo-mark img.brand-symbol{display:block;max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;}
